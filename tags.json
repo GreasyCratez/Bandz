@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "bandz",
+  "kind": "effect",
+  "style": "filter-eq",
+  "family": "Filter",
+  "tags": [
+    "filter",
+    "multi-filter",
+    "lfo",
+    "sweep",
+    "sound-design",
+    "experimental",
+    "morphing",
+    "stereo"
+  ],
+  "clap": [
+    "audio-effect",
+    "filter",
+    "stereo"
+  ],
+  "vst3": "Fx|Filter"
+}

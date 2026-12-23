@@ -1,0 +1,47 @@
+{
+  "name": "Bandz",
+  "manufacturer": "GreasyCratez",
+  "version": "0.2.1",
+  "sdk-version": "1.2",
+  "format": "vst2",
+  "kind": "effect",
+  "uid": "Bndz",
+  "numInputs": 2,
+  "numOutputs": 2,
+  "category": "Effect",
+  "shortName": "BANDZ",
+  "knobs": [
+    {
+      "parameter": 1,
+      "label": "Center"
+    },
+    {
+      "parameter": 2,
+      "label": "Width"
+    },
+    {
+      "parameter": 13,
+      "label": "Mix"
+    }
+  ],
+  "shiftKnobs": [
+    {
+      "parameter": 6,
+      "label": "Reso"
+    },
+    {
+      "parameter": 10,
+      "label": "LFO Dpth"
+    },
+    {
+      "parameter": 9,
+      "label": "LFO Rate"
+    }
+  ],
+  "file32": "VST/bandz-arm32.so",
+  "file64": "VST/bandz-arm64.so",
+  "description": "A steep band filter for sound design: a high-pass and a low-pass in series, as a band pass or a band reject, with an XY pad for centre and width, 12 / 24 / 48 dB per octave edges, a left / right spread, drive, a lag that makes the band swim to where you point, and an LFO.",
+  "author": "GreasyCratez",
+  "url": "",
+  "license": "MIT"
+}

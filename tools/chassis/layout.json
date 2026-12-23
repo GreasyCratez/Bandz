@@ -1,0 +1,149 @@
+{
+ "name": "Bandz",
+ "cells": [
+  {
+   "par": "Center",
+   "c": 0,
+   "r": 0,
+   "switch": false,
+   "steps": 0
+  },
+  {
+   "par": "Width",
+   "c": 0,
+   "r": 1,
+   "switch": false,
+   "steps": 0
+  },
+  {
+   "par": "Slope",
+   "c": 0,
+   "r": 2,
+   "switch": false,
+   "steps": 3
+  },
+  {
+   "par": "Mode",
+   "c": 0,
+   "r": 3,
+   "switch": false,
+   "steps": 2
+  },
+  {
+   "par": "Spread",
+   "c": 1,
+   "r": 0,
+   "switch": false,
+   "steps": 0
+  },
+  {
+   "par": "Reso",
+   "c": 1,
+   "r": 1,
+   "switch": false,
+   "steps": 0
+  },
+  {
+   "par": "Drive",
+   "c": 1,
+   "r": 2,
+   "switch": false,
+   "steps": 0
+  },
+  {
+   "par": "Smooth",
+   "c": 1,
+   "r": 3,
+   "switch": false,
+   "steps": 0
+  },
+  {
+   "par": "LFO Rate",
+   "c": 2,
+   "r": 0,
+   "switch": false,
+   "steps": 0
+  },
+  {
+   "par": "LFO Depth",
+   "c": 2,
+   "r": 1,
+   "switch": false,
+   "steps": 41
+  },
+  {
+   "par": "LFO Shape",
+   "c": 2,
+   "r": 2,
+   "switch": false,
+   "steps": 5
+  },
+  {
+   "par": "Flip",
+   "c": 2,
+   "r": 3,
+   "switch": true,
+   "steps": 0
+  },
+  {
+   "par": "Wander",
+   "c": 3,
+   "r": 0,
+   "switch": false,
+   "steps": 0
+  },
+  {
+   "par": "Glide",
+   "c": 3,
+   "r": 1,
+   "switch": false,
+   "steps": 0
+  },
+  {
+   "par": "Mix",
+   "c": 3,
+   "r": 2,
+   "switch": false,
+   "steps": 0
+  },
+  {
+   "par": "Level",
+   "c": 3,
+   "r": 3,
+   "switch": false,
+   "steps": 0
+  }
+ ],
+ "colours": [
+  [
+   104,
+   152,
+   226
+  ],
+  [
+   236,
+   180,
+   70
+  ],
+  [
+   236,
+   140,
+   172
+  ]
+ ],
+ "print": [
+  "steep band filter",
+  "Filter",
+  "a lit band of bars; what lies outside it is cut down to dots",
+  "Center / Width",
+  [
+   "Band",
+   "Shape",
+   "LFO"
+  ],
+  {},
+  [
+   "Spread"
+  ]
+ ]
+}
